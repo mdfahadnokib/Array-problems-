@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int A[10];
+    printf("১০টি সংখ্যা ইনপুট দিন:\n");
+    for(int i = 0; i < 10; i++) {
+        scanf("%d", &A[i]);
+    }
+   int sum =0;
+    for( int i = 0; i < 10; i++) {
+        sum=sum+A[i];
+        }
+        printf("Sum:%d",sum);
+ return 0;
+}
